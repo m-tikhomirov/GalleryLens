@@ -1,0 +1,8 @@
+.DS_Store
+.build/
+.swiftpm/
+build/
+xcuserdata/
+*.xcuserstate
+.asc/
+.hive_skills_reviews/

@@ -1,0 +1,20 @@
+Copyright (c) 2026 Max Tikhomirov. All rights reserved.
+
+GalleryLens is published as source for reference. You may read the source code, and you may build
+and run GalleryLens from it on your own computers for your own use. Viewing and forking this
+repository on GitHub, as GitHub's Terms of Service allow, is also permitted.
+
+Without the copyright holder's prior written permission, you may not:
+
+- copy, distribute, sublicense or sell GalleryLens or any part of it, in source or compiled form;
+- distribute or publish modified versions of GalleryLens, or applications derived from it;
+- publish GalleryLens or any application derived from it on the Mac App Store, any other app
+  store, or any other distribution channel.
+
+Official builds of GalleryLens are published only by the copyright holder.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT
+NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
